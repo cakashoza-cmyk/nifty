@@ -531,6 +531,44 @@
 0.0
 ],
 "scored": false
+},
+{
+"id": "2026-12-10-21d",
+"made_on": "2026-12-10",
+"data_date": "2026-12-10",
+"close": 25719.45,
+"horizon_days": 21,
+"model_version": "v1.0",
+"pred_pct": 0.978,
+"pred_band": "flat",
+"drift_pct": 0.978,
+"weights": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"scored": false
+},
+{
+"id": "2026-12-10-63d",
+"made_on": "2026-12-10",
+"data_date": "2026-12-10",
+"close": 25719.45,
+"horizon_days": 63,
+"model_version": "v1.0",
+"pred_pct": 2.919,
+"pred_band": "flat",
+"drift_pct": 2.919,
+"weights": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"scored": false
 }
 ]
 }
