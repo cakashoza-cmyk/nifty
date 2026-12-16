@@ -1,6 +1,6 @@
 {
  "version": "v1.0",
- "generated_ist": "2026-12-16 19:31 IST",
+ "generated_ist": "2026-12-17 04:04 IST",
  "data_date": "2026-12-16",
  "signature": {
   "21": {
@@ -246,8 +246,8 @@
    "ey_gap_pctile_since_2021": 42.6,
    "real_repo": -0.17,
    "real_10y": 1.11,
-   "usdinr_hist_3m_pct": -4.13,
-   "brent_3m_pct": -4.49,
+   "usdinr_hist_3m_pct": -4.02,
+   "brent_3m_pct": -36.29,
    "fii_last": 1984.41,
    "fii_days": 17,
    "fii_sum_recent": 9335.71,
@@ -392,7 +392,7 @@
     "trend": 6.91,
     "valuation": 19.546,
     "volatility": 2.881,
-    "rupee": -2.076
+    "rupee": -1.967
    },
    "model_has_edge": false
   },
@@ -529,7 +529,7 @@
     "trend": 6.91,
     "valuation": 19.546,
     "volatility": 2.881,
-    "rupee": -4.214
+    "rupee": -4.106
    },
    "model_has_edge": false
   }
