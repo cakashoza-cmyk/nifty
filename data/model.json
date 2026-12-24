@@ -1,7 +1,7 @@
 {
  "version": "v1.0",
- "generated_ist": "2026-12-24 15:26 IST",
- "data_date": "2026-12-23",
+ "generated_ist": "2026-12-25 01:59 IST",
+ "data_date": "2026-12-24",
  "signature": {
   "21": {
    "mask": [
@@ -44,11 +44,11 @@
   }
  ],
  "condition": {
-  "as_of": "2026-12-23",
-  "close": 25526.0,
-  "s50": 24740.45,
-  "s200": 24015.26,
-  "dist200_pct": 6.29,
+  "as_of": "2026-12-24",
+  "close": 25280.4,
+  "s50": 24791.62,
+  "s200": 24019.26,
+  "dist200_pct": 5.25,
   "trend": "rising",
   "trend_hist": {
    "rising": {
@@ -69,11 +69,11 @@
    },
    "mixed": {
     "21": {
-     "n": 976,
-     "median": 1.64,
+     "n": 977,
+     "median": 1.63,
      "p10": -6.07,
      "p90": 6.8,
-     "pos": 65.4
+     "pos": 65.3
     },
     "63": {
      "n": 963,
@@ -92,7 +92,7 @@
      "pos": 58.3
     },
     "63": {
-     "n": 1618,
+     "n": 1619,
      "median": 3.2,
      "p10": -11.91,
      "p90": 18.91,
@@ -100,17 +100,17 @@
     }
    }
   },
-  "pb": 3.13,
-  "pb_pctile": 26.0,
+  "pb": 3.1,
+  "pb_pctile": 24.4,
   "pb_since": "1999-01-01",
   "val_band": "below_avg",
   "val_hist": {
    "cheap": {
     "63": {
-     "n": 1390,
+     "n": 1391,
      "median": 8.5,
      "p10": -7.18,
-     "p90": 27.3,
+     "p90": 27.24,
      "pos": 76.3
     },
     "252": {
@@ -146,8 +146,8 @@
      "pos": 65.7
     },
     "252": {
-     "n": 1318,
-     "median": 6.95,
+     "n": 1319,
+     "median": 6.9,
      "p10": -7.64,
      "p90": 22.59,
      "pos": 67.5
@@ -186,51 +186,51 @@
     }
    }
   },
-  "pe": 20.79,
-  "pe_pctile_since_2021": 20.2,
-  "pe_band_since_2021": "below_avg",
-  "dy": 1.34,
+  "pe": 20.59,
+  "pe_pctile_since_2021": 15.3,
+  "pe_band_since_2021": "cheap",
+  "dy": 1.35,
   "all_days": {
    "21": {
-    "n": 6941,
+    "n": 6942,
     "median": 1.38,
     "p10": -6.18,
     "p90": 8.35,
     "pos": 60.8
    },
    "63": {
-    "n": 6899,
+    "n": 6900,
     "median": 3.61,
     "p10": -9.2,
     "p90": 17.15,
-    "pos": 63.8
+    "pos": 63.9
    },
    "252": {
-    "n": 6710,
-    "median": 11.14,
+    "n": 6711,
+    "median": 11.13,
     "p10": -12.8,
-    "p90": 48.17,
-    "pos": 74.2
+    "p90": 48.16,
+    "pos": 74.1
    }
   },
-  "vix": 13.07,
-  "vix_pctile": 25.0,
+  "vix": 12.66,
+  "vix_pctile": 20.5,
   "vix_band": "calm",
   "vix_since": "2018-01-01",
   "vix_hist": {
    "calm": {
-    "n": 735,
-    "median": 3.1,
+    "n": 730,
+    "median": 3.2,
     "p10": -7.77,
     "p90": 10.82,
-    "pos": 61.4
+    "pos": 61.6
    },
    "normal": {
-    "n": 690,
-    "median": 1.54,
-    "p10": -6.88,
+    "n": 696,
+    "median": 1.52,
+    "p10": -6.95,
     "p90": 9.03,
-    "pos": 58.6
+    "pos": 58.3
    },
    "nervous": {
     "n": 737,
@@ -241,20 +241,20 @@
    }
   },
   "macro": {
-   "ey_gap": -2.47,
-   "ey": 4.81,
-   "ey_gap_pctile_since_2021": 46.3,
+   "ey_gap": -2.42,
+   "ey": 4.86,
+   "ey_gap_pctile_since_2021": 51.2,
    "real_repo": -0.17,
    "real_10y": 1.11,
-   "usdinr_hist_3m_pct": -3.02,
+   "usdinr_hist_3m_pct": -3.2,
    "brent_3m_pct": -19.01,
-   "fii_last": 14.33,
-   "fii_days": 22,
-   "fii_sum_recent": -6350.82,
+   "fii_last": -1855.15,
+   "fii_days": 23,
+   "fii_sum_recent": -9678.63,
    "fii_n_recent": 5,
-   "dii_last": 160.5,
-   "dii_days": 22,
-   "dii_sum_recent": 12346.28,
+   "dii_last": 2211.2,
+   "dii_days": 23,
+   "dii_sum_recent": 13206.99,
    "dii_n_recent": 5
   }
  },
@@ -285,114 +285,114 @@
    ],
    "gate_reason": "no variable cut walk-forward error by 1% or more versus drift",
    "baseline": {
-    "n": 932,
+    "n": 933,
     "start": "2008-01-29",
-    "end": "2026-11-17",
-    "mae": 4.125,
-    "drift_mae": 4.125,
-    "naive_mae": 4.179,
+    "end": "2026-11-25",
+    "mae": 4.124,
+    "drift_mae": 4.124,
+    "naive_mae": 4.177,
     "hit": 32.4,
     "drift_hit": 32.4,
     "naive_hit": 32.2,
-    "up_share": 59.8
+    "up_share": 59.7
    },
    "backtest": {
-    "n": 932,
+    "n": 933,
     "start": "2008-01-29",
-    "end": "2026-11-17",
-    "mae": 4.125,
-    "drift_mae": 4.125,
-    "naive_mae": 4.179,
+    "end": "2026-11-25",
+    "mae": 4.124,
+    "drift_mae": 4.124,
+    "naive_mae": 4.177,
     "hit": 32.4,
     "drift_hit": 32.4,
     "naive_hit": 32.2,
-    "up_share": 59.8
+    "up_share": 59.7
    },
    "single": {
     "momentum": {
-     "n": 932,
+     "n": 933,
      "start": "2008-01-29",
-     "end": "2026-11-17",
-     "mae": 4.168,
-     "drift_mae": 4.125,
-     "naive_mae": 4.179,
+     "end": "2026-11-25",
+     "mae": 4.167,
+     "drift_mae": 4.124,
+     "naive_mae": 4.177,
      "hit": 32.7,
      "drift_hit": 32.4,
      "naive_hit": 32.2,
-     "up_share": 59.8
+     "up_share": 59.7
     },
     "trend": {
-     "n": 932,
+     "n": 933,
      "start": "2008-01-29",
-     "end": "2026-11-17",
-     "mae": 4.233,
-     "drift_mae": 4.125,
-     "naive_mae": 4.179,
+     "end": "2026-11-25",
+     "mae": 4.232,
+     "drift_mae": 4.124,
+     "naive_mae": 4.177,
      "hit": 32.4,
      "drift_hit": 32.4,
      "naive_hit": 32.2,
-     "up_share": 59.8
+     "up_share": 59.7
     },
     "valuation": {
-     "n": 932,
+     "n": 933,
      "start": "2008-01-29",
-     "end": "2026-11-17",
-     "mae": 4.28,
-     "drift_mae": 4.125,
-     "naive_mae": 4.179,
-     "hit": 34.7,
+     "end": "2026-11-25",
+     "mae": 4.279,
+     "drift_mae": 4.124,
+     "naive_mae": 4.177,
+     "hit": 34.6,
      "drift_hit": 32.4,
      "naive_hit": 32.2,
-     "up_share": 59.8
+     "up_share": 59.7
     },
     "volatility": {
-     "n": 932,
+     "n": 933,
      "start": "2008-01-29",
-     "end": "2026-11-17",
-     "mae": 4.138,
-     "drift_mae": 4.125,
-     "naive_mae": 4.179,
+     "end": "2026-11-25",
+     "mae": 4.137,
+     "drift_mae": 4.124,
+     "naive_mae": 4.177,
      "hit": 32.6,
      "drift_hit": 32.4,
      "naive_hit": 32.2,
-     "up_share": 59.8
+     "up_share": 59.7
     },
     "rupee": {
-     "n": 932,
+     "n": 933,
      "start": "2008-01-29",
-     "end": "2026-11-17",
-     "mae": 4.246,
-     "drift_mae": 4.125,
-     "naive_mae": 4.179,
+     "end": "2026-11-25",
+     "mae": 4.245,
+     "drift_mae": 4.124,
+     "naive_mae": 4.177,
      "hit": 32.7,
      "drift_hit": 32.4,
      "naive_hit": 32.2,
-     "up_share": 59.8
+     "up_share": 59.7
     }
    },
    "ungated": {
-    "n": 932,
+    "n": 933,
     "start": "2008-01-29",
-    "end": "2026-11-17",
+    "end": "2026-11-25",
     "mae": 4.49,
-    "drift_mae": 4.125,
-    "naive_mae": 4.179,
+    "drift_mae": 4.124,
+    "naive_mae": 4.177,
     "hit": 35.8,
     "drift_hit": 32.4,
     "naive_hit": 32.2,
-    "up_share": 59.8
+    "up_share": 59.7
    },
-   "n_fit": 5410,
-   "drift_pct": 0.979,
-   "pred_pct": 0.979,
+   "n_fit": 5411,
+   "drift_pct": 0.978,
+   "pred_pct": 0.978,
    "pred_band": "flat",
    "band_pct": 2.0,
    "features_now": {
-    "momentum": 0.693,
-    "trend": 6.291,
-    "valuation": 20.053,
-    "volatility": -0.635,
-    "rupee": -0.075
+    "momentum": -2.109,
+    "trend": 5.251,
+    "valuation": 20.885,
+    "volatility": -0.548,
+    "rupee": 0.702
    },
    "model_has_edge": false
   },
@@ -519,27 +519,27 @@
     "naive_hit": 35.3,
     "up_share": 64.0
    },
-   "n_fit": 5326,
-   "drift_pct": 2.93,
-   "pred_pct": 2.93,
+   "n_fit": 5327,
+   "drift_pct": 2.931,
+   "pred_pct": 2.931,
    "pred_band": "flat",
    "band_pct": 4.0,
    "features_now": {
-    "momentum": 9.0,
-    "trend": 6.291,
-    "valuation": 20.053,
-    "volatility": -0.635,
-    "rupee": -2.908
+    "momentum": 7.53,
+    "trend": 5.251,
+    "valuation": 20.885,
+    "volatility": -0.548,
+    "rupee": -3.022
    },
    "model_has_edge": false
   }
  },
  "lessons": [
-  "1 month (21 trading days) walk-forward back-test 2008-01-29 to 2026-11-17, 932 forecasts: model error 4.125% vs drift 4.125% vs 'no change' 4.179%; band right 32.4% vs drift 32.4% vs 'no change' 32.2%. Nifty rose over 21 days 59.8% of the time. Gate: no variable cut walk-forward error by 1% or more versus drift.",
-  "1 month: no variable has earned weight, so the forecast is just the historical drift (0.979% in log terms).",
+  "1 month (21 trading days) walk-forward back-test 2008-01-29 to 2026-11-25, 933 forecasts: model error 4.124% vs drift 4.124% vs 'no change' 4.177%; band right 32.4% vs drift 32.4% vs 'no change' 32.2%. Nifty rose over 21 days 59.7% of the time. Gate: no variable cut walk-forward error by 1% or more versus drift.",
+  "1 month: no variable has earned weight, so the forecast is just the historical drift (0.978% in log terms).",
   "3 months (63 trading days) walk-forward back-test 2008-04-01 to 2026-09-22, 916 forecasts: model error 7.121% vs drift 7.121% vs 'no change' 7.362%; band right 33.8% vs drift 33.8% vs 'no change' 35.3%. Nifty rose over 63 days 64.0% of the time. Gate: no variable cut walk-forward error by 1% or more versus drift.",
-  "3 months: no variable has earned weight, so the forecast is just the historical drift (2.93% in log terms).",
-  "Live research log: 3 forecasts scored so far (too few to judge)."
+  "3 months: no variable has earned weight, so the forecast is just the historical drift (2.931% in log terms).",
+  "Live research log: 4 forecasts scored so far (too few to judge)."
  ],
  "bands": {
   "valuation": [
@@ -582,10 +582,10 @@
  "pe_break": "2021-03-31",
  "live_score": {
   "21": {
-   "n": 3,
-   "band_hit": 100.0,
-   "drift_band_hit": 100.0,
-   "naive_band_hit": 100.0
+   "n": 4,
+   "band_hit": 75.0,
+   "drift_band_hit": 75.0,
+   "naive_band_hit": 75.0
   },
   "63": {
    "n": 0,
